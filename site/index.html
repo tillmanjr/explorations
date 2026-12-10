@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="build" content="{{build}}">
+<title>Explorations</title>
+<meta name="description" content="Interactive explorations by Tillman Dickson, Jr.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Explorations</h1>
+  <p class="lede">Interactive pages, made while thinking something through.</p>
+</header>
+<main>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search" aria-label="Search explorations" autocomplete="off">
+    <div class="chips" role="group" aria-label="Filter by tag">{{tags}}</div>
+    <span id="count" class="count" aria-live="polite">{{count}}</span>
+  </div>
+  <div id="grid" class="grid">
+{{cards}}
+  </div>
+  <p id="none" class="empty" hidden>No exploration matches.</p>
+</main>
+<script src="index.js"></script>
+</body>
+</html>
